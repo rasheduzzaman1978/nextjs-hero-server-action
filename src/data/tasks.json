@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Design homepage UI",
+    "description": "Create wireframe and final UI design for homepage",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-04-15",
+    "assignedTo": "John Doe",
+    "tags": ["design", "frontend"],
+    "createdAt": "2026-04-10"
+  },
+  {
+    "id": 2,
+    "title": "Develop login API",
+    "description": "Build authentication API for login and signup",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-04-18",
+    "assignedTo": "Alice Smith",
+    "tags": ["backend", "api"],
+    "createdAt": "2026-04-11"
+  },
+  {
+    "id": 3,
+    "title": "Fix dashboard bugs",
+    "description": "Resolve UI glitches and loading issues in dashboard",
+    "status": "pending",
+    "priority": "medium",
+    "dueDate": "2026-04-20",
+    "assignedTo": "Michael Lee",
+    "tags": ["bugfix", "dashboard"],
+    "createdAt": "2026-04-12"
+  },
+  {
+    "id": 4,
+    "title": "Write unit tests",
+    "description": "Add unit tests for user service module",
+    "status": "completed",
+    "priority": "medium",
+    "dueDate": "2026-04-14",
+    "assignedTo": "Emma Johnson",
+    "tags": ["testing", "backend"],
+    "createdAt": "2026-04-09"
+  },
+  {
+    "id": 5,
+    "title": "Setup CI/CD pipeline",
+    "description": "Configure GitHub Actions for deployment automation",
+    "status": "in-progress",
+    "priority": "high",
+    "dueDate": "2026-04-22",
+    "assignedTo": "David Brown",
+    "tags": ["devops", "automation"],
+    "createdAt": "2026-04-13"
+  },
+  {
+    "id": 6,
+    "title": "Optimize database queries",
+    "description": "Improve performance of slow SQL queries",
+    "status": "pending",
+    "priority": "high",
+    "dueDate": "2026-04-25",
+    "assignedTo": "Sophia Wilson",
+    "tags": ["database", "performance"],
+    "createdAt": "2026-04-14"
+  },
+  {
+    "id": 7,
+    "title": "Create landing page content",
+    "description": "Write headings, descriptions, and CTA texts",
+    "status": "completed",
+    "priority": "low",
+    "dueDate": "2026-04-16",
+    "assignedTo": "James Taylor",
+    "tags": ["content", "marketing"],
+    "createdAt": "2026-04-08"
+  },
+  {
+    "id": 8,
+    "title": "Implement dark mode",
+    "description": "Add dark theme support across the application",
+    "status": "in-progress",
+    "priority": "medium",
+    "dueDate": "2026-04-28",
+    "assignedTo": "Olivia Martinez",
+    "tags": ["frontend", "theme"],
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": 9,
+    "title": "Prepare project documentation",
+    "description": "Document setup process and API usage guide",
+    "status": "pending",
+    "priority": "low",
+    "dueDate": "2026-04-30",
+    "assignedTo": "Daniel Anderson",
+    "tags": ["documentation", "project"],
+    "createdAt": "2026-04-16"
+  },
+  {
+    "id": 10,
+    "title": "Deploy staging server",
+    "description": "Deploy the latest build to staging environment",
+    "status": "completed",
+    "priority": "high",
+    "dueDate": "2026-04-19",
+    "assignedTo": "William Thomas",
+    "tags": ["deployment", "server"],
+    "createdAt": "2026-04-10"
+  }
+]
